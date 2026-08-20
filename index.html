@@ -1,0 +1,73 @@
+<!-- ================================================================
+     MIN FØRSTE NETTSIDE
+     ================================================================
+     Alt som starter med <!-- og slutter med --> er en KOMMENTAR.
+     Kommentarer er notater til deg selv. Nettleseren hopper over dem,
+     så du kan skrive hva du vil her uten at det vises på siden.
+
+     Tips: Endre teksten, lagre (Ctrl+S / Cmd+S), og se hva som skjer!
+     ================================================================ -->
+
+<!DOCTYPE html>
+<!-- ^ Denne linjen sier bare: "dette er et HTML-dokument". Ikke tenk på den. -->
+
+<html lang="no">
+<!-- ^ Her starter hele nettsiden. lang="no" sier at siden er på norsk. -->
+
+  <head>
+    <!-- HEAD = "hodet". Her ligger info OM siden som du ikke ser direkte.
+         F.eks. tittelen på fanen øverst i nettleseren. -->
+
+    <meta charset="UTF-8" />
+    <!-- ^ Sørger for at æ, ø og å vises riktig. La den stå. -->
+
+    <title>Min første nettside</title>
+    <!-- ^ Dette blir teksten på fanen øverst i nettleseren. Prøv å endre den! -->
+
+    <link rel="stylesheet" href="style.css" />
+    <!-- ^ Kobler siden til filen style.css, som bestemmer hvordan ting SER UT
+         (farger, størrelser osv). Vi ser på den etterpå. -->
+  </head>
+
+  <body>
+    <!-- BODY = "kroppen". ALT du faktisk ser på siden ligger her inne. -->
+
+    <h1>Hei, jeg heter Akshayan!</h1>
+    <!-- ^ <h1> er den STØRSTE overskriften. Det er én per side, øverst. -->
+
+    <p>Dette er min aller første nettside. Jeg lager den selv i VS Code.</p>
+    <!-- ^ <p> betyr "paragraph" = et vanlig avsnitt med tekst. -->
+
+    <h2>Litt om meg</h2>
+    <!-- ^ <h2> er en litt mindre overskrift (underoverskrift). -->
+
+    <p>Tre ting jeg liker:</p>
+
+    <ul>
+      <!-- ^ <ul> = "unordered list" = en punktliste. -->
+      <li>1 – Jeg liker å spille fotball</li>
+      <li>2 – Jeg spiller for OSI</li>
+      <li>3 – Jeg tar master i Pedagogikk</li>
+      <!-- ^ Hver <li> er ett punkt i lista. "li" = "list item". -->
+    </ul>
+
+    <h2>En knapp</h2>
+    <p>
+      <a href="https://www.google.com" class="knapp">Trykk her</a>
+    </p>
+    <!-- ^ <a> er en LENKE. href="..." sier hvor lenka går.
+         class="knapp" gjør at style.css kan få den til å se ut som en knapp. -->
+
+    <hr />
+    <!-- ^ En horisontal strek, bare til pynt. -->
+
+    <p><small>Laget av meg – <span id="dato">dagens dato</span></small></p>
+
+    <!-- ================================================================
+         VIL DU LEGGE TIL ET BILDE? Fjern <!-- og --> rundt linja under,
+         og bytt ut adressen med et bilde du finner på nettet.
+         ================================================================ -->
+    <!-- <img src="https://picsum.photos/400" alt="Et tilfeldig bilde" /> -->
+
+  </body>
+</html>

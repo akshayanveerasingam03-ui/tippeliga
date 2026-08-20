@@ -1,0 +1,55 @@
+/* ================================================================
+   STYLE.CSS – her bestemmer vi hvordan siden SER UT
+   ================================================================
+   I CSS skriver vi kommentarer mellom /* og */ (ikke som i HTML).
+
+   Oppskriften er alltid den samme:
+
+     hva-vil-du-endre {
+       egenskap: verdi;
+     }
+
+   Prøv å endre tallene og fargene under, lagre, og se hva som skjer!
+   ================================================================ */
+
+/* "body" = hele siden. Dette gjelder alt. */
+body {
+  font-family: Arial, sans-serif;   /* Skrifttype */
+  max-width: 600px;                 /* Hvor bred teksten får være */
+  margin: 40px auto;                /* Luft rundt, og midtstiller siden */
+  padding: 0 20px;                  /* Litt luft på sidene */
+  line-height: 1.6;                 /* Avstand mellom linjene */
+  color: #333333;                   /* Tekstfarge (mørk grå) */
+  background-color: #000000;        /* Bakgrunnsfarge (svart) */
+}
+
+/* Den store overskriften */
+h1 {
+  color: #e53e3e;                   /* Rød */
+}
+
+/* Underoverskriftene */
+h2 {
+  color: #a855f7;
+  margin-top: 30px;
+}
+
+/* Punktlista */
+li {
+  margin-bottom: 6px;               /* Litt luft mellom hvert punkt */
+}
+
+/* Alt med class="knapp" (lenka vår) */
+.knapp {
+  display: inline-block;
+  background-color: #e53e3e;        /* Bakgrunn på knappen */
+  color: white;                     /* Tekstfarge på knappen */
+  padding: 10px 18px;               /* Størrelsen på knappen */
+  border-radius: 6px;               /* Runde hjørner */
+  text-decoration: none;            /* Fjerner understreken lenker vanligvis har */
+}
+
+/* Hva som skjer NÅR DU HOLDER MUSA over knappen */
+.knapp:hover {
+  background-color: #c4302b;        /* Litt mørkere rød */
+}
